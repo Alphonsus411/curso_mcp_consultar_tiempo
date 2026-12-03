@@ -1,0 +1,16 @@
+{
+  "name": "curso_mcp_consultar_tiempo",
+  "version": "1.0.0",
+  "description": "MCP consultar tiempo",
+  "license": "MIT",
+  "author": "Adolfo González",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  }
+}
